@@ -377,6 +377,37 @@
   text-decoration: underline;
 }
 
+/* ============================================
+   Generated Index Category Pages: Compact List Layout
+   ============================================ */
+
+html.plugin-docs-doc-category-generated-index-page article.col {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 0 0 100% !important;
+}
+
+html.plugin-docs-doc-category-generated-index-page .row {
+  row-gap: 0.375rem;
+}
+
+html.plugin-docs-doc-category-generated-index-page .card {
+  padding: 0.6rem 1rem !important;
+  border-radius: var(--radius-md) !important;
+}
+
+html.plugin-docs-doc-category-generated-index-page .card h2 {
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  margin-bottom: 0 !important;
+}
+
+html.plugin-docs-doc-category-generated-index-page .card p {
+  font-size: 0.82rem !important;
+  margin-bottom: 0 !important;
+  margin-top: 0.1rem !important;
+}
+
 /* Footer responsive */
 @media screen and (max-width: 768px) {
   .custom-footer__container {
