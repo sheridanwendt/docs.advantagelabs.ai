@@ -6,9 +6,37 @@ description: Install the AEO Engine Pixel on your Webflow site.
 
 # Webflow Access
 
-Follow these steps to install the AEO Engine Pixel on your Webflow site.
+## Method 1 (Recommended): Grant Advantage Labs Access
 
-## Steps
+This is our preferred installation method.
+
+By providing access to your Webflow workspace, our team can:
+
+- Install the AEO Engine Pixel for you
+- Verify the installation is functioning properly
+- Troubleshoot any setup issues
+- Publish and optimize blog content as part of your AEO program
+- Manage future website updates without requiring additional access requests
+
+### Granting Access
+
+**Step 1: Log in to your Webflow Dashboard.**
+
+**Step 2: Open Workspace Settings.**
+
+**Step 3: Select Members.**
+
+**Step 4: Invite the Advantage Labs team as a Workspace Member.**
+
+**Step 5: Grant Designer permissions.**
+
+**Step 6: Notify your onboarding specialist once access has been granted.**
+
+---
+
+## Method 2: Install the AEO Engine Pixel Yourself
+
+### Steps
 
 **Step 1: Log in to your Webflow Dashboard.**
 
@@ -49,3 +77,5 @@ At the top right of the page, click **Publish → Publish to Selected Domains**.
 This pushes the Pixel to the live version of your website, which AEO Engine will scan.
 
 ![Webflow Custom Code settings](https://downloads.intercomcdn.com/i/o/xx2wxnfz/1855074258/cf0e4a0e176b1bb16a0ab7d0f312/image.png)
+
+**Step 9: Notify your onboarding specialist after installation so we can verify the Pixel is active.**
