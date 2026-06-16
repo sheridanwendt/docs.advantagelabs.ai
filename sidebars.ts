@@ -5,6 +5,13 @@ const sidebars: SidebarsConfig = {
     'advantage-engine/overview',
     {
       type: 'category',
+      label: 'Best Practices',
+      items: [
+        'advantage-engine/best-practices/How-to-verify-your-Google-Business-Profile',
+      ],
+    },
+    {
+      type: 'category',
       label: 'Onboarding',
       items: [
         'advantage-engine/onboarding/gbp-access',
